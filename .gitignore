@@ -1,0 +1,29 @@
+# Private config and local environment
+config.php
+config.local.php
+.env
+*.local.php
+
+# Uploads: keep protection files, ignore user photos
+uploads/*
+!uploads/.htaccess
+!uploads/index.html
+
+# Backups, exports and archives
+*.zip
+*.tar
+*.tar.gz
+*.sql
+!database.sql
+
+# Local guides and development files
+ACCESS-GUIDE.md
+migrate.php
+anishop-*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
